@@ -1,8 +1,14 @@
-<!-- Header -->
+<!-- Header & Specialization -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=1200&color=00F7FF&center=true&vCenter=true&width=800&height=55&lines=Mausam+Kumar;AI+%26+ML+Developer+%7C+Software+Engineer" alt="Mausam Kumar" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=36&pause=1200&color=00F7FF&center=true&vCenter=true&width=850&height=60&lines=%F0%9F%91%8B+Hi%2C+I%27m+Mausam+Kumar;AI+%26+ML+Enthusiast+%7C+Software+Developer" alt="Hi, I'm Mausam Kumar" />
   <br />
-  <sub><b>B.Tech CSE @ ABES Engineering College</b> &nbsp;&bull;&nbsp; AI / ML &bull; Data Science &bull; Full-Stack Systems</sub>
+  <h3>🎓 B.Tech CSE Student &bull; ABES Engineering College</h3>
+  <p>
+    <code>AI &amp; Machine Learning</code> &bull;
+    <code>Data Science &amp; Visualization</code> &bull;
+    <code>DSA (Java / C++ / Python)</code> &bull;
+    <code>Full-Stack Web Development</code>
+  </p>
 </div>
 
 <br />
@@ -12,19 +18,19 @@
   <table>
     <tr>
       <td align="center" width="33%">
-        <sub><b>AI / ML &amp; DATA</b></sub><br /><br />
+        <sub><b>AI / ML &amp; DATA SCIENCE</b></sub><br /><br />
         <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch&theme=dark" alt="AI and ML Stack" /><br />
-        <sub><code>NumPy</code> &bull; <code>Pandas</code> &bull; <code>Plotly</code> &bull; <code>Seaborn</code> &bull; <code>Power BI</code></sub>
+        <sub><code>NumPy</code> &bull; <code>Pandas</code> &bull; <code>Matplotlib</code> &bull; <code>Seaborn</code> &bull; <code>Plotly</code> &bull; <code>Power BI</code></sub>
       </td>
       <td align="center" width="33%">
-        <sub><b>CORE &amp; FULL-STACK</b></sub><br /><br />
+        <sub><b>LANGUAGES &amp; FULL-STACK</b></sub><br /><br />
         <img src="https://skillicons.dev/icons?i=java,cpp,c,js,react,nodejs,express&theme=dark" alt="Core and Web Stack" /><br />
-        <sub><code>DSA</code> &bull; <code>REST APIs</code> &bull; <code>HTML5 / CSS3</code></sub>
+        <sub><code>DSA</code> &bull; <code>HTML5</code> &bull; <code>CSS3</code> &bull; <code>REST APIs</code></sub>
       </td>
       <td align="center" width="33%">
-        <sub><b>DATA STORES &amp; INFRA</b></sub><br /><br />
+        <sub><b>DATABASES &amp; DEV TOOLS</b></sub><br /><br />
         <img src="https://skillicons.dev/icons?i=mysql,mongodb,aws,linux,git,github,vscode&theme=dark" alt="Databases and Tools" /><br />
-        <sub><code>Git Actions</code> &bull; <code>CLI</code> &bull; <code>Cloud Basics</code></sub>
+        <sub><code>GitHub Actions</code> &bull; <code>Linux CLI</code> &bull; <code>Cloud Basics</code></sub>
       </td>
     </tr>
   </table>
@@ -32,29 +38,48 @@
 
 <br />
 
-<!-- 3D Contribution Model (Self-Hosted via GitHub Actions) -->
+<!-- Self-Hosted GitHub Stats, Languages & Contribution Graph (Zero API Errors) -->
+<div align="center">
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Details & Contribution Graph" width="100%" />
+</div>
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" align="center">
+        <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" width="100%" />
+      </td>
+      <td width="50%" align="center">
+        <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos Per Language" width="100%" />
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most Commit Language" width="100%" />
+      </td>
+      <td width="50%" align="center">
+        <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive Time" width="100%" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+<br />
+
+<!-- GitHub Streak -->
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=erkumarmausam-sudo&background=0d1117&border=1f2937&stroke=1f2937&ring=00F7FF&fire=00F7FF&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00F7FF&sideLabels=00F7FF&dates=8b949e" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<!-- 3D Contribution Model -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
     <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
   </picture>
-</div>
-
-<br />
-
-<!-- Automated Lowlighter Metrics Dashboard -->
-<div align="center">
-  <table>
-    <tr>
-      <td width="55%" valign="top">
-        <img src="./metrics/overview.svg" alt="GitHub Overview, Coding Habits & Recent Activity" width="100%" />
-      </td>
-      <td width="45%" valign="top">
-        <img src="./metrics/languages.svg" alt="Languages & Starred Topics" width="100%" />
-      </td>
-    </tr>
-  </table>
 </div>
 
 <br />
@@ -88,7 +113,10 @@
 
 <br />
 
-<!-- Minimal Footer -->
+---
+
 <div align="center">
-  <sub><code>erkumarmausam-sudo</code> &bull; Automated via GitHub Actions, <code>lowlighter/metrics</code> &amp; <code>github-profile-3d-contrib</code></sub>
+  If you find my GitHub profile useful please consider giving a star to my projects ❤
+  <br>
+  ⭐ Built with ❤️ by <b>Mausam Kumar</b>
 </div>
