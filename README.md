@@ -38,27 +38,27 @@
 
 <br />
 
-<!-- Self-Hosted GitHub Stats, Languages & Contribution Graph (Zero API Errors) -->
+<!-- GitHub Stats, Languages & Contribution Graph -->
 <div align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Details & Contribution Graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=erkumarmausam-sudo&theme=tokyonight" alt="Profile Details & Contribution Graph" width="100%" />
 </div>
 
 <div align="center">
   <table>
     <tr>
       <td width="50%" align="center">
-        <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" width="100%" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=erkumarmausam-sudo&theme=tokyonight" alt="GitHub Stats" width="100%" />
       </td>
       <td width="50%" align="center">
-        <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos Per Language" width="100%" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=erkumarmausam-sudo&theme=tokyonight" alt="Repos Per Language" width="100%" />
       </td>
     </tr>
     <tr>
       <td width="50%" align="center">
-        <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most Commit Language" width="100%" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=erkumarmausam-sudo&theme=tokyonight" alt="Most Commit Language" width="100%" />
       </td>
       <td width="50%" align="center">
-        <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive Time" width="100%" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=erkumarmausam-sudo&theme=tokyonight&utcOffset=5.5" alt="Productive Time" width="100%" />
       </td>
     </tr>
   </table>
@@ -69,17 +69,6 @@
 <!-- GitHub Streak -->
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=erkumarmausam-sudo&background=0d1117&border=1f2937&stroke=1f2937&ring=00F7FF&fire=00F7FF&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00F7FF&sideLabels=00F7FF&dates=8b949e" alt="GitHub Streak" />
-</div>
-
-<br />
-
-<!-- 3D Contribution Model -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
-    <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
-  </picture>
 </div>
 
 <br />
